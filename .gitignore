@@ -1,0 +1,7 @@
+/build/
+/.env
+/.env.*
+*.bin
+*.log
+*.zip
+*.tar.gz
